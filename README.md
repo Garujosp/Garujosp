@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá, eu sou o Gabriel 👋
 
-<!--
-**Garujosp/Garujosp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Gestor de tráfego pago e desenvolvedor web**, em busca de oportunidade remota.
 
-Here are some ideas to get you started:
+## O que eu faço
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Campanhas de Meta Ads e Google Ads com foco em contatos pelo WhatsApp
+- Landing pages e sites em HTML, CSS e JavaScript
+- Sites e lojas em WordPress e WooCommerce
+- Mensuração com Google Tag Manager e GA4
+
+## Tecnologias
+
+HTML5 · CSS3 · JavaScript · WordPress · WooCommerce · Google Tag Manager · GA4 · Meta Ads · Google Ads
+
+## Contato
+
+📧 gabriel.araujo100@gmail.com
+
+🔗 [LinkedIn](https://www.linkedin.com/in/gabriel-araujo-614912319/)
